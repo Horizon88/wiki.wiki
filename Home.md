@@ -1,19 +1,44 @@
 LICENSE AND TABLE OF CONTENTS. 
 
-Everyone is allowed to use this data, but changing it is not allowed _ UNLESS it is submitted through the github. 
+Everyone is allowed to use this data, but changing it is not allowed _UNLESS_ it is submitted through the github. 
+
+If you make changes to this data, you must do it through a github submission. 
 
 This makes the data freely accessible by everyone by making this database an the open source directory.
 
+This means you can copy to this data, or link from this data (if you link to the appropriate section) #Linking rules
+
+This information deserves to be free - it is the laws imposed on citizens by government for things like company law and immigration. These are very important aspects of freedom and sovereignty. If there is an issue with the data, please help us to correct it by submitting a pull request. 
+
+#FAQ
+
+-What is this?-
+This is the license file for data on various aspects of FlagTheory
+
+We have tried our best to categorize:
+* Companies acts
+* Immigration Acts
+* Constitutions
+* Other legal documents. 
+
+_How can I improve this data?_
+
+You can modify this data by submitting a pull request
+
+_How Can I correct a mistake?
+
+You can modify this data by submitting a pull request
+
 You will find:
 
-Visa Free
-
+#Visa Free Access (our attempt at making this)
 #Citizenship Acts Worldwide
+#
 
-Immigration options Access Passports.io
+Immigration options -  Passports.io
 
-1. Jus Solei
-2. Jus Sanguine
+1. Jus Solei laws
+2. Jus Sanguine laws
 3. Immigration by investment programs
 4. Other options 
 
@@ -22,10 +47,16 @@ Checkout or contribute to Incorporations.IO
 2. KYC Laws
 3. Tax Treaties
 
-
 If you are a lawyer, public agent, notary goto ______ we'd like to work with you. 
 
 KYC-Chain.io
+
+LISCENSED UNDER GPLV3 - GNU GENERAL PUBLIC LICENSE Version 3 
+
+The above must accompany each document. 
+
+====
+
 
 GNU GENERAL PUBLIC LICENSE
 
