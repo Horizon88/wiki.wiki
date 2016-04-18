@@ -1,14 +1,10 @@
 # Summary
 
-> Panama is a small country of about 4 million people located in Central America. It is a great location for residency, incorporation, banking and trusts.
+> Panama is a small country of about 4 million people located in Central America. It is a great location for residency, citizenship, incorporation, banking and trusts.
 
 ***
-
-# Incorporation
-https://github.com/Horizon88/Horizon/wiki/PA-Companies-Act  _this would be the companies act_
-
 # Residency
-Residency Investment Programs in Panama have been ongoing for several years. 
+Residency investment programs in Panama have been ongoing for several years. There are a multitude of program options for each situation and need. Some of Panama's great benefits are: 
 
 * Relatively Low Cost
 * Efficient application process
@@ -28,9 +24,13 @@ https://github.com/Horizon88/Horizon/wiki/PA  _should be Horizon/wiki/PA-Citizen
 
 https://github.com/Horizon88/Horizon/wiki/PA-Travel  _this would be a list of Visa Travel stuff_
 
+# Incorporation
+https://github.com/Horizon88/Horizon/wiki/PA-Companies-Act  _this would be the companies act_
+
+## Tax Treaties
+
 
 # Banking
-
 | Bank          | About         | Link                           |
 | ------------- |:-------------:| ------------------------------:|
 | CreditCorp    | Panama Bank   | https://www.credicorpbank.com/ |
@@ -38,3 +38,4 @@ https://github.com/Horizon88/Horizon/wiki/PA-Travel  _this would be a list of Vi
 | Multibank     | Panama Bank   | https://www.multibank.com.pa/  |
 
 # Trusts / Foundations
+
