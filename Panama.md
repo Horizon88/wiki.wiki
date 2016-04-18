@@ -7,7 +7,6 @@
 # Incorporation
 https://github.com/Horizon88/Horizon/wiki/PA-Companies-Act (this would be the companies act)
 
-
 # Residency
 Residency Investment Programs in Panama have been ongoing for several years. 
 
