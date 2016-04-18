@@ -5,7 +5,7 @@
 ***
 
 # Incorporation
-https://github.com/Horizon88/Horizon/wiki/PA-Companies-Act (this would be the companies act)
+https://github.com/Horizon88/Horizon/wiki/PA-Companies-Act  _this would be the companies act_
 
 # Residency
 Residency Investment Programs in Panama have been ongoing for several years. 
@@ -24,9 +24,9 @@ Residency Investment Programs in Panama have been ongoing for several years.
 
 # Citizenship
 There is NOT any investment for instant citizenship program currently in effect.
-https://github.com/Horizon88/Horizon/wiki/PA  (should be https://github.com/Horizon88/Horizon/wiki/PA-Citizenship-Act/)
+https://github.com/Horizon88/Horizon/wiki/PA  _should be https://github.com/Horizon88/Horizon/wiki/PA-Citizenship-Act/_
 
-https://github.com/Horizon88/Horizon/wiki/PA-Travel  (this would be a list of Visa Travel stuff)
+https://github.com/Horizon88/Horizon/wiki/PA-Travel  _this would be a list of Visa Travel stuff_
 
 
 # Banking
