@@ -19,12 +19,12 @@ Residency Investment Programs in Panama have been ongoing for several years.
 ### Teak (Executive Decree 343)
 ### Real Estate (Executive Decree 343)
 ### Friendly Nations Visa
-### You can qualify as a person of means, POM visa for an investment of $300,000. 
+### Person of Means, POM (visa for an investment of $300,000)
 ### Pensioner
 
 # Citizenship
 There is NOT any investment for instant citizenship program currently in effect.
-https://github.com/Horizon88/Horizon/wiki/PA  _should be https://github.com/Horizon88/Horizon/wiki/PA-Citizenship-Act/_
+https://github.com/Horizon88/Horizon/wiki/PA  _should be Horizon/wiki/PA-Citizenship-Act/_
 
 https://github.com/Horizon88/Horizon/wiki/PA-Travel  _this would be a list of Visa Travel stuff_
 
