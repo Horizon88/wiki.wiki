@@ -27,7 +27,14 @@ https://github.com/Horizon88/Horizon/wiki/PA-Travel  _this would be a list of Vi
 # Incorporation
 https://github.com/Horizon88/Horizon/wiki/PA-Companies-Act  _this would be the companies act_
 
-## Tax Treaties
+
+# KYC Requirements
+
+
+# Tax Treaties
+
+
+
 
 
 # Banking
